@@ -1,0 +1,17 @@
+# Node
+node_modules
+npm-debug.log
+
+# Build output
+dist
+
+# Environment files
+.env
+
+# Docker
+docker-data
+db_data
+*.log
+
+# OS
+.DS_Store
